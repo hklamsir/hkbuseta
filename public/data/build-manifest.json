@@ -1,7 +1,7 @@
 {
-  "built": "2026-12-05T02:57:39.344Z",
-  "updated": "2026-12-05 02:57",
-  "buildId": "e3fae854",
+  "built": "2026-12-09T05:58:02.248Z",
+  "updated": "2026-12-09 05:58",
+  "buildId": "340ba805",
   "stops": 6746,
   "routes": 1574,
   "routeStops": 35877,
@@ -9,7 +9,7 @@
     {
       "name": "stops.json.gz",
       "raw": 403369,
-      "gz": 160598
+      "gz": 160596
     },
     {
       "name": "routes.json.gz",
@@ -20,7 +20,7 @@
   "companies": {
     "kmb": {
       "label": "九巴及龍運",
-      "buildId": "947b5efb",
+      "buildId": "10ec7181",
       "stops": 6746,
       "routes": 1574,
       "routeStops": 35877,
@@ -28,7 +28,7 @@
         {
           "name": "stops.json.gz",
           "raw": 403369,
-          "gz": 160598
+          "gz": 160596
         },
         {
           "name": "routes.json.gz",
