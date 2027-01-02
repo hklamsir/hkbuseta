@@ -1,10 +1,10 @@
 {
-  "built": "2026-12-30T02:00:10.984Z",
-  "updated": "2026-12-30 02:00",
-  "buildId": "0284685b",
+  "built": "2027-01-02T02:05:19.030Z",
+  "updated": "2027-01-02 02:05",
+  "buildId": "97a3dc05",
   "stops": 6763,
-  "routes": 1604,
-  "routeStops": 36319,
+  "routes": 1605,
+  "routeStops": 36328,
   "files": [
     {
       "name": "stops.json.gz",
@@ -13,17 +13,17 @@
     },
     {
       "name": "routes.json.gz",
-      "raw": 547482,
-      "gz": 164276
+      "raw": 547639,
+      "gz": 164345
     }
   ],
   "companies": {
     "kmb": {
       "label": "九巴及龍運",
-      "buildId": "a86c586c",
+      "buildId": "9a4ca4e7",
       "stops": 6763,
-      "routes": 1604,
-      "routeStops": 36319,
+      "routes": 1605,
+      "routeStops": 36328,
       "files": [
         {
           "name": "stops.json.gz",
@@ -32,27 +32,27 @@
         },
         {
           "name": "routes.json.gz",
-          "raw": 547482,
-          "gz": 164276
+          "raw": 547639,
+          "gz": 164345
         }
       ]
     },
     "ctb": {
       "label": "城巴及新巴",
-      "buildId": "86d01c5f",
+      "buildId": "e9df6df8",
       "stops": 2593,
-      "routes": 826,
-      "routeStops": 17609,
+      "routes": 814,
+      "routeStops": 17456,
       "files": [
         {
           "name": "ctb-stops.json.gz",
           "raw": 154121,
-          "gz": 52714
+          "gz": 52700
         },
         {
           "name": "ctb-routes.json.gz",
-          "raw": 291757,
-          "gz": 93890
+          "raw": 289445,
+          "gz": 92942
         }
       ]
     }
